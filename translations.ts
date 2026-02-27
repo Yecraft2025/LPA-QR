@@ -1,0 +1,47 @@
+
+export type Language = 'en' | 'zh';
+
+export const translations = {
+  en: {
+    title: 'eSIM LPA Tool',
+    contact: 'Contact',
+    smdpLabel: 'SM-DP+ Address',
+    required: 'Required',
+    matchingIdLabel: 'Matching ID / Activation Code',
+    smdpOidLabel: 'SM-DP+ OID',
+    optional: 'Optional',
+    lpaStringLabel: 'LPA Activation String',
+    scannableNow: 'Scannable Now',
+    shareableLink: 'Shareable Link',
+    copyLink: 'Copy Link',
+    openLink: 'Open Link Directly',
+    copyAddress: 'Copy Address',
+    copyMatchingId: 'Copy Activation Code',
+    copyOid: 'Copy OID',
+    copyLpaString: 'Copy LPA String',
+    placeholderSmdp: 'e.g. rsp.truphone.com',
+    placeholderMatching: 'Enter Activation Code',
+    placeholderOid: 'Enter SM-DP+ OID (rarely used)',
+  },
+  zh: {
+    title: 'eSIM LPA Tool',
+    contact: '联系我们',
+    smdpLabel: 'SM-DP+ Address',
+    required: '必填',
+    matchingIdLabel: 'Matching ID / Activation Code',
+    smdpOidLabel: 'SM-DP+ OID',
+    optional: '选填',
+    lpaStringLabel: 'LPA Activation String',
+    scannableNow: '立即扫描',
+    shareableLink: '分享链接',
+    copyLink: '复制链接',
+    openLink: '直接打开链接',
+    copyAddress: '复制 Address',
+    copyMatchingId: '复制 Activation Code',
+    copyOid: '复制 OID',
+    copyLpaString: '复制 LPA Activation String',
+    placeholderSmdp: '例如：rsp.truphone.com',
+    placeholderMatching: '输入 Activation Code',
+    placeholderOid: '输入 SM-DP+ OID（基本不用）',
+  }
+};
